@@ -32,33 +32,18 @@ def calculate_expected_values(score_probabilities, mpp_odds_home, mpp_odds_draw,
         # among all people who guessed the correct result.
         player_percentage = (p_score / p_result) * 100
         
-        # MPP Bonus Rules:
-        if player_percentage > 30:
-            bonus = 20
-        elif 20 <= player_percentage <= 30:
-            bonus = 30
-        elif 5 <= player_percentage < 20:
-            bonus = 50
-        elif 0.5 <= player_percentage < 5:
-            bonus = 70
-        else:
-            bonus = 100
-            
         # Expected Points Formula:
-        # If you predict this score, you get `mpp_odds` points if the result (1N2) is correct.
-        # You get `mpp_odds + bonus` points if the exact score is correct.
-        # EV = P(Result) * mpp_odds + P(Exact Score) * bonus
-        expected_points = (p_result * mpp_odds) + (p_score * bonus)
+        # EV = P(Result) * mpp_odds
+        expected_points = (p_result * mpp_odds)
         
         evs.append({
             "score": f"{home_goals}-{away_goals}",
             "expected_points": expected_points,
             "probability": p_score,
-            "bonus_if_exact": bonus,
             "mpp_odds": mpp_odds,
             "rarity_percentage": player_percentage
         })
         
-    # Return sorted by expected value, highest first
-    return sorted(evs, key=lambda x: x['expected_points'], reverse=True)
+    # Return sorted by expected value, then by probability (both highest first)
+    return sorted(evs, key=lambda x: (x['expected_points'], x['probability']), reverse=True)
 

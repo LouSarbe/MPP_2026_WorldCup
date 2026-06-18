@@ -55,7 +55,10 @@ def main():
         print(f"Loading MPP points from file: {args.file}")
         try:
             with open(args.file, 'r', encoding='utf-8') as f:
-                matches_data = json.load(f)
+                import re
+                content = f.read()
+                content = re.sub(r'//.*', '', content)
+                matches_data = json.loads(content)
             use_file = True
         except Exception as e:
             print(f"Error loading {args.file}: {e}. Falling back to default behavior.")
@@ -164,7 +167,7 @@ def main():
         df['rarity_percentage'] = df['rarity_percentage'].map("{:.1f}%".format)
         df['expected_points'] = df['expected_points'].map("{:.2f}".format)
         
-        print(df[['score', 'expected_points', 'probability', 'bonus_if_exact', 'mpp_odds', 'rarity_percentage']].to_string(index=False))
+        print(df[['score', 'expected_points', 'probability', 'mpp_odds', 'rarity_percentage']].to_string(index=False))
         print("\n" + "="*40 + "\n")
 
 if __name__ == "__main__":
