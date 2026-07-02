@@ -1,14 +1,15 @@
-def calculate_expected_values(score_probabilities, mpp_odds_home, mpp_odds_draw, mpp_odds_away):
+def calculate_expected_values(score_probabilities, true_p_home, true_p_draw, true_p_away, mpp_odds_home, mpp_odds_draw, mpp_odds_away):
     """
     Given the probabilities of each exact score (derived from bookmaker odds), 
     and the actual MPP points (odds) for the match, calculates the Expected Value (EV)
     of points for MonPetitProno.
     """
     
-    # Calculate the true probability of each outcome based on our poisson model
-    p_home_win = sum(p for (h, a), p in score_probabilities.items() if h > a)
-    p_draw = sum(p for (h, a), p in score_probabilities.items() if h == a)
-    p_away_win = sum(p for (h, a), p in score_probabilities.items() if h < a)
+    # Use the mathematically accurate true probabilities (margin removed)
+    # rather than summing up truncated exact scores which underestimates favorites
+    p_home_win = true_p_home
+    p_draw = true_p_draw
+    p_away_win = true_p_away
     
     evs = []
     

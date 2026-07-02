@@ -156,18 +156,38 @@ def main():
         score_probs = get_score_probabilities(xg_home, xg_away, max_goals=6)
         
         # 4. Calculate MonPetitProno Expected Values using mpp odds
-        evs = calculate_expected_values(score_probs, mpp_home, mpp_draw, mpp_away)
+        evs = calculate_expected_values(score_probs, true_p_home, true_p_draw, true_p_away, mpp_home, mpp_draw, mpp_away)
         
-        # 5. Display top 3 predictions
+        # 5. Display top predictions
+        def print_bets(bets):
+            if not bets:
+                return
+            df = pd.DataFrame(bets)
+            df['probability'] = (df['probability'] * 100).map("{:.1f}%".format)
+            df['rarity_percentage'] = df['rarity_percentage'].map("{:.1f}%".format)
+            df['expected_points'] = df['expected_points'].map("{:.2f}".format)
+            print(df[['score', 'expected_points', 'probability', 'mpp_odds', 'rarity_percentage']].to_string(index=False))
+
         print("\nTop 3 Best Bets for MonPetitProno:")
-        top_3 = evs[:3]
-        df = pd.DataFrame(top_3)
-        # Format the dataframe for better display
-        df['probability'] = (df['probability'] * 100).map("{:.1f}%".format)
-        df['rarity_percentage'] = df['rarity_percentage'].map("{:.1f}%".format)
-        df['expected_points'] = df['expected_points'].map("{:.2f}".format)
+        print_bets(evs[:3])
         
-        print(df[['score', 'expected_points', 'probability', 'mpp_odds', 'rarity_percentage']].to_string(index=False))
+        def get_outcome(score_str):
+            h, a = map(int, score_str.split('-'))
+            if h > a: return 'Home Win'
+            elif h == a: return 'Draw'
+            else: return 'Away Win'
+
+        if evs:
+            best_outcome = get_outcome(evs[0]['score'])
+            bets_by_outcome = {'Home Win': [], 'Draw': [], 'Away Win': []}
+            for bet in evs:
+                bets_by_outcome[get_outcome(bet['score'])].append(bet)
+                
+            for outcome in ['Home Win', 'Draw', 'Away Win']:
+                if outcome != best_outcome:
+                    print(f"\nTop 2 Best Bets for {outcome}:")
+                    print_bets(bets_by_outcome[outcome][:2])
+
         print("\n" + "="*40 + "\n")
 
 if __name__ == "__main__":

@@ -1,0 +1,194 @@
+=== Brazil vs Japan ===
+Probability Odds (Bookmaker) -> 1: 1.77 | N: 3.70 | 2: 5.35
+MPP Payout Points            -> 1: 65.0 | N: 121.0 | 2: 141.0
+Estimated xG                 -> Brazil: 1.48 | Japan: 0.72
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  1-0           35.93       16.3%      65.0             29.5%
+  2-0           35.93       12.1%      65.0             21.9%
+  2-1           35.93        8.8%      65.0             15.8%
+
+========================================
+
+=== Germany vs Paraguay ===
+Probability Odds (Bookmaker) -> 1: 1.33 | N: 5.20 | 2: 9.50
+MPP Payout Points            -> 1: 45.0 | N: 140.0 | 2: 169.0
+Estimated xG                 -> Germany: 2.12 | Paraguay: 0.65
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  2-0           32.24       14.1%      45.0             19.7%
+  1-0           32.24       13.3%      45.0             18.6%
+  3-0           32.24       10.0%      45.0             14.0%
+
+========================================
+
+=== Netherlands vs Morocco ===
+Probability Odds (Bookmaker) -> 1: 2.30 | N: 3.10 | 2: 3.65
+MPP Payout Points            -> 1: 80.0 | N: 114.0 | 2: 122.0
+Estimated xG                 -> Netherlands: 1.10 | Morocco: 0.81
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  0-0           35.66       14.9%     114.0             47.5%
+  1-1           35.66       13.2%     114.0             42.1%
+  2-2           35.66        2.9%     114.0              9.3%
+
+========================================
+
+=== Ivory Coast vs Norway ===
+Probability Odds (Bookmaker) -> 1: 3.70 | N: 3.50 | 2: 2.02
+MPP Payout Points            -> 1: 123.0 | N: 119.0 | 2: 75.0
+Estimated xG                 -> Ivory Coast: 0.95 | Norway: 1.39
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  0-1           35.33       13.3%      75.0             28.3%
+  0-2           35.33        9.3%      75.0             19.7%
+  1-2           35.33        8.9%      75.0             18.8%
+
+========================================
+
+=== France vs Sweden ===
+Probability Odds (Bookmaker) -> 1: 1.27 | N: 6.40 | 2: 11.50
+MPP Payout Points            -> 1: 38.0 | N: 148.0 | 2: 182.0
+Estimated xG                 -> France: 2.48 | Sweden: 0.70
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  2-0           29.03       12.8%      38.0             16.7%
+  3-0           29.03       10.6%      38.0             13.9%
+  1-0           29.03       10.3%      38.0             13.5%
+
+========================================
+
+=== Mexico vs Ecuador ===
+Probability Odds (Bookmaker) -> 1: 2.25 | N: 2.95 | 2: 4.20
+MPP Payout Points            -> 1: 84.0 | N: 108.0 | 2: 122.0
+Estimated xG                 -> Mexico: 1.03 | Ecuador: 0.67
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  1-0           36.55       18.8%      84.0             43.3%
+  2-0           36.55        9.7%      84.0             22.4%
+  2-1           36.55        6.5%      84.0             15.0%
+
+========================================
+
+=== England vs DR Congo ===
+Probability Odds (Bookmaker) -> 1: 1.26 | N: 5.80 | 2: 16.00
+MPP Payout Points            -> 1: 39.0 | N: 144.0 | 2: 181.0
+Estimated xG                 -> England: 2.11 | DR Congo: 0.42
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  2-0           30.09       17.8%      39.0             23.1%
+  1-0           30.09       16.9%      39.0             21.9%
+  3-0           30.09       12.5%      39.0             16.2%
+
+========================================
+
+=== Belgium vs Senegal ===
+Probability Odds (Bookmaker) -> 1: 2.20 | N: 3.30 | 2: 3.40
+MPP Payout Points            -> 1: 80.0 | N: 112.0 | 2: 123.0
+Estimated xG                 -> Belgium: 1.24 | Senegal: 0.94
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  1-0           34.58       14.0%      80.0             32.4%
+  2-0           34.58        8.7%      80.0             20.1%
+  2-1           34.58        8.2%      80.0             18.9%
+
+========================================
+
+=== United States vs Bosnia ===
+Probability Odds (Bookmaker) -> 1: 1.39 | N: 5.30 | 2: 10.00
+MPP Payout Points            -> 1: 52.0 | N: 132.0 | 2: 157.0
+Estimated xG                 -> United States: 2.07 | Bosnia: 0.62
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  2-0           37.11       14.6%      52.0             20.4%
+  1-0           37.11       14.1%      52.0             19.7%
+  3-0           37.11       10.0%      52.0             14.1%
+
+========================================
+
+=== Spain vs Austria ===
+Probability Odds (Bookmaker) -> 1: 1.28 | N: 5.20 | 2: 10.50
+MPP Payout Points            -> 1: 41.0 | N: 140.0 | 2: 182.0
+Estimated xG                 -> Spain: 2.11 | Austria: 0.58
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  2-0           29.97       15.1%      41.0             20.7%
+  1-0           29.97       14.3%      41.0             19.6%
+  3-0           29.97       10.6%      41.0             14.5%
+
+========================================
+
+=== Portugal vs Croatia ===
+Probability Odds (Bookmaker) -> 1: 1.76 | N: 3.65 | 2: 4.60
+MPP Payout Points            -> 1: 73.0 | N: 114.0 | 2: 133.0
+Estimated xG                 -> Portugal: 1.53 | Croatia: 0.83
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  1-0           39.15       14.4%      73.0             26.8%
+  2-0           39.15       11.0%      73.0             20.5%
+  2-1           39.15        9.2%      73.0             17.1%
+
+========================================
+
+=== Switzerland vs Algeria ===
+Probability Odds (Bookmaker) -> 1: 2.00 | N: 3.30 | 2: 4.00
+MPP Payout Points            -> 1: 61.0 | N: 122.0 | 2: 148.0
+Estimated xG                 -> Switzerland: 1.29 | Algeria: 0.82
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  0-1           35.14       10.0%     148.0             41.9%
+  1-2           35.14        5.3%     148.0             22.2%
+  0-2           35.14        4.1%     148.0             17.2%
+
+========================================
+
+=== Australia vs Egypt ===
+Probability Odds (Bookmaker) -> 1: 3.45 | N: 2.95 | 2: 2.50
+MPP Payout Points            -> 1: 113.0 | N: 106.0 | 2: 92.0
+Estimated xG                 -> Australia: 0.79 | Egypt: 0.98
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  0-1           35.77       16.7%      92.0             43.0%
+  0-2           35.77        8.2%      92.0             21.1%
+  1-2           35.77        6.5%      92.0             16.7%
+
+========================================
+
+=== Argentina vs Cape Verde ===
+Probability Odds (Bookmaker) -> 1: 1.17 | N: 8.50 | 2: 20.00
+MPP Payout Points            -> 1: 25.0 | N: 165.0 | 2: 213.0
+Estimated xG                 -> Argentina: 2.78 | Cape Verde: 0.54
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  2-0           20.90       13.9%      25.0             16.7%
+  3-0           20.90       12.9%      25.0             15.4%
+  1-0           20.90       10.0%      25.0             12.0%
+
+========================================
+
+=== Colombia vs Ghana ===
+Probability Odds (Bookmaker) -> 1: 1.51 | N: 3.80 | 2: 7.50
+MPP Payout Points            -> 1: 66.0 | N: 114.0 | 2: 139.0
+Estimated xG                 -> Colombia: 1.57 | Ghana: 0.54
+
+Top 3 Best Bets for MonPetitProno:
+score expected_points probability  mpp_odds rarity_percentage
+  1-0           41.28       19.0%      66.0             30.4%
+  2-0           41.28       14.9%      66.0             23.8%
+  2-1           41.28        8.1%      66.0             12.9%
+
+========================================
